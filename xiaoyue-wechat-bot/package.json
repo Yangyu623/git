@@ -1,0 +1,29 @@
+﻿{
+  "name": "xiaoyue-wechat-bot",
+  "version": "1.0.0",
+  "description": "小跃AI伴侣 - 微信好友版 | 基于Wechaty的虚拟伴侣机器人",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["wechaty", "wechat", "companion", "ai", "chatbot"],
+  "license": "MIT",
+  "dependencies": {
+    "wechaty": "^1.20.2",
+    "qrcode-terminal": "^0.12.0",
+    "zhipuai-sdk-nodejs-v4": "^0.1.12",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/qrcode-terminal": "^0.12.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

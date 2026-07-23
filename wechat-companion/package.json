@@ -1,0 +1,35 @@
+{
+    "name": "xiaoyue-wechat-companion",
+    "version": "1.0.0",
+    "description": "灏忚穬 - 浣犵殑寰俊AI濂藉弸",
+    "main": "dist/server.js",
+    "scripts": {
+        "build": "tsc && copy src\\\\persona.json dist\\\\persona.json /Y",
+        "dev": "tsc --watch",
+        "start": "node dist/server.js",
+        "wechat": "node dist/wechat-bridge.js",
+        "telegram": "node dist/telegram-bot.js"
+    },
+    "dependencies": {
+        "axios": "^1.6.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "node-telegram-bot-api": "^1.2.0",
+        "qrcode-terminal": "^0.12.0",
+        "wechaty": "^1.20.2",
+        "wechaty-puppet-wechat4u": "^1.14.14",
+        "ws": "^8.16.0",
+        "zhipuai-sdk-nodejs-v4": "^0.1.12"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "@types/node": "^20.10.0",
+        "@types/ws": "^8.5.10",
+        "typescript": "^5.3.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
